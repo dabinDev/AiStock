@@ -1,8 +1,8 @@
 ﻿# data 目录索引
 
-> 生成时间：2026-12-02 14:00:14
+> 生成时间：2026-12-03 18:29:07
 > 本文件覆盖 data 目录当前可见内容，并保留已有历史文件入口。
-> 日期目录数量：209
+> 日期目录数量：210
 > 编码：UTF-8 with BOM
 
 ## 主要文件
@@ -18,6 +18,7 @@
 | 日期目录 | 合计条数 | 日文件 |
 | --- | ---: | --- |
 | [./eastmoney_shortline/](./eastmoney_shortline/) | - | - |
+| [./2026-12-03/](./2026-12-03/) | 513 | [shortline.md](./2026-12-03/shortline.md) |
 | [./2026-12-02/](./2026-12-02/) | 546 | [shortline.md](./2026-12-02/shortline.md) |
 | [./2026-12-01/](./2026-12-01/) | 1098 | [shortline.md](./2026-12-01/shortline.md) |
 | [./2026-11-27/](./2026-11-27/) | 384 | [shortline.md](./2026-11-27/shortline.md) |
@@ -736,6 +737,8 @@
 | 文件 | [./2026-12-01/shortline.md](./2026-12-01/shortline.md) |
 | 目录 | [./2026-12-02/](./2026-12-02/) |
 | 文件 | [./2026-12-02/shortline.md](./2026-12-02/shortline.md) |
+| 目录 | [./2026-12-03/](./2026-12-03/) |
+| 文件 | [./2026-12-03/shortline.md](./2026-12-03/shortline.md) |
 | 目录 | [./eastmoney_shortline/](./eastmoney_shortline/) |
 | 目录 | [./eastmoney_shortline/2026-02-01/](./eastmoney_shortline/2026-02-01/) |
 | 文件 | [./eastmoney_shortline/2026-02-01/shortline.md](./eastmoney_shortline/2026-02-01/shortline.md) |
